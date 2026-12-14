@@ -66,3 +66,4 @@ scripts/
   daily-post.yml         … 毎日の自動投稿ワークフロー
   refresh-token.yml       … トークン更新用ワークフロー（手動実行）
 ```
+最終確認日: 2026-12-14（Actions自動停止防止のための更新）
